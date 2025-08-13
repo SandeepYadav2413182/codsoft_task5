@@ -27,7 +27,7 @@ while (op.lower()).strip()!="exit":
             values=list(contact.values())
             for i in range(0,Len):
                 l=values[i]
-                print("Contact Name: ",l[0]," Contact Number: ",numList[0])
+                print("Contact Name: ",l[0]," Contact Number: ",numList[i])
                 print("\n")
     
     #SEARCH SECTION
